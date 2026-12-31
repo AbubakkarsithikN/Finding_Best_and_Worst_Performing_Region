@@ -151,7 +151,8 @@ Finding_Best_and_Worst_Performing_Region/
 │   └── Sivaharini Retail Analytics Dashboard.png
 │
 └── phase6/
-    └── Best_Worst_Region_Analysis_Dataset_Synthetic_Completed.xlsx
+    ├── Best_Worst_Region_Analysis_Dataset_Synthetic_Completed.xlsx
+    └── phase6/Screenshot(983).png 
 ```
 
 ### Phase-wise Description
