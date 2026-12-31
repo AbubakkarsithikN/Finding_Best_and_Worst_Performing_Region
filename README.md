@@ -124,7 +124,7 @@ and interactive filtering functionality.
 
 ## 8. Dashboard Preview
 
-![Sivaharini Retail Analytics Dashboard](phase5/Sivaharini%20Retail%20Analytics%20Dashboard.png)
+![Sivaharini Retail Analytics Dashboard](phase6/Screenshot(983).png)
 
 ## 9. Project Structure
 
